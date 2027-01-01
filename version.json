@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "apk_url": "https://github.com/MJ-Hadad/babbi-library/releases/latest/download/app-release.apk",
+  "notes": "Initial release with fingerprint login."
+}
